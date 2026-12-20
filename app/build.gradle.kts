@@ -49,7 +49,9 @@ android {
         }
         create("fdroid") {
             dimension = "distribution"
-            applicationId = "dev.localtype.keyboard.fdroid"
+            // The fork's test APK installs alongside the official apps.
+            applicationId = "dev.localtype.keyboard.fdroid.kumori.test"
+            versionNameSuffix = "-kumori-test.1"
             // The catalog build shares defaultConfig's version: its own package has its own version-code line,
             // so it no longer needs a pinned name and code (0.5.42 (63) until November 20, 2026).
             buildConfigField("boolean", "INCLUDES_NANO", "false")

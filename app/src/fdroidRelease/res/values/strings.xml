@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LocalType Test</string>
+    <string name="ime_name">LocalType Test</string>
+    <string name="spell_checker_name">LocalType Test spell checker</string>
+</resources>
